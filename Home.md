@@ -1,24 +1,14 @@
-# StreamApi
+# Stream Api
 
-`package stream;
+* The Stream API allows processing collections efficiently using operations like filtering, mapping and reducing. 
+* Stream API process data on the go and works without changing original data.
+* It is used to transform data effectively.
 
-import java.util.ArrayList;
-import java.util.List;
-import java.util.stream.Collectors;
 
-public class StreamApiExample {
-	
-	public static void main(String[] args) {
-		List<String> name = new ArrayList<>();
-		name.add("Adhav");
-		name.add("Tharun");
-		name.add("Karthick");
-		name.add("Santhosh");
-		name.add("Akilan");
-		name.add("Adhav");
-		List<String> distinctNSorted = name.stream().distinct().sorted().collect(Collectors.toList());
-		distinctNSorted.forEach(t->System.out.println(t));
-		
-	}
-}
-`
+***
+
+
+
+![image](https://github.com/user-attachments/assets/916e0984-52ca-4125-9236-affa7bb05cba)
+![image](https://github.com/user-attachments/assets/43628f70-9c72-44e3-9767-300c796138b3)
+
